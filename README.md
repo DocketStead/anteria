@@ -21,7 +21,7 @@ tools and sources each person gets, and **how much** of each shared quota they m
 - [Security](#security)
 - [Deployment](#deployment)
 - [Development](#development)
-- [Full documentation](https://docketlab.github.io/anteria/) (website)
+- [Full documentation](https://docketstead.github.io/anteria/) (website)
 - [Code guide](docs/code-guide.md) (separate page, for reading the source)
 
 ---
@@ -239,7 +239,7 @@ whole server.
 ## Tools
 
 Each tool is a separate permission. Details on results, shrinking and caching are in the
-[documentation](https://docketlab.github.io/anteria/tools/).
+[documentation](https://docketstead.github.io/anteria/tools/).
 
 ### Patent search
 
@@ -364,7 +364,7 @@ Everyone manages their own tokens: one per client or script, each with only what
 > ⚠️ Keep the master key (or passphrase) **separate from database backups**. If a passphrase is lost,
 > the stored source keys cannot be recovered and must be entered again.
 
-Details: [Credentials at rest](https://docketlab.github.io/anteria/data-and-security/#credentials-at-rest).
+Details: [Credentials at rest](https://docketstead.github.io/anteria/data-and-security/#credentials-at-rest).
 
 ---
 
@@ -381,7 +381,7 @@ Details: [Credentials at rest](https://docketlab.github.io/anteria/data-and-secu
   downloaded again if lost (a few hours); no backup needed.
 - Sessions live in memory: a restart signs everyone out.
 
-More in the [configuration page](https://docketlab.github.io/anteria/configuration/#deployment): sign-in throttling, logs,
+More in the [configuration page](https://docketstead.github.io/anteria/configuration/#deployment): sign-in throttling, logs,
 retention.
 
 ---
@@ -404,7 +404,7 @@ cargo build && ci/inspector-smoke.sh target/debug/anteria-server   # needs Node 
 | Smoke test | `ci/inspector-smoke.sh` creates an account and a token, then drives `/mcp` with the [MCP Inspector](https://github.com/modelcontextprotocol/inspector) CLI |
 | CI | `.github/workflows/ci.yml`: format, clippy (warnings as errors), tests and the smoke test on every push to `main` and every pull request |
 | Format on commit | `git config core.hooksPath .githooks` once per clone |
-| Documentation website | <https://docketlab.github.io/anteria/>, in its own repository, [DocketLab/DocketLab.github.io](https://github.com/DocketLab/DocketLab.github.io) (`content/anteria/`): change its pages together with the behaviour they describe |
+| Documentation website | <https://docketstead.github.io/anteria/>, in its own repository, [DocketStead/docketstead.github.io](https://github.com/DocketStead/docketstead.github.io) (`content/anteria/`): change its pages together with the behaviour they describe |
 | Screenshots | `assets/doc/`, served by `/doc`; copied to the website repository (`static/images/anteria/admin/`) when they change |
 | Logo and favicon | `assets/brand/`, served by the server's pages; the website repository has a copy of the logo (`static/images/anteria/`) |
 | OPS reference material | The EPO publishes the OPS reference guide, OpenAPI spec and schemas at <https://developers.epo.org> |

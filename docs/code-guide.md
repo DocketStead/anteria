@@ -2,7 +2,7 @@
 
 A map of the source for people reading or reviewing the code: where things are, how a request
 flows through the server, and the conventions the code follows. What the server *does* is in the
-[README](../README.md) and the [documentation](https://docketlab.github.io/anteria/). This page covers where that
+[README](../README.md) and the [documentation](https://docketstead.github.io/anteria/). This page covers where that
 behaviour lives in the code.
 
 Every module starts with a `//!` comment that explains its purpose, and every item has a doc

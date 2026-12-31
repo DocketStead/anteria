@@ -1,5 +1,5 @@
 //! The Anteria logo and favicon, served from the binary so the pages still load nothing from
-//! elsewhere. The files are in `assets/brand/` (the DocketLab website keeps a copy of the logo).
+//! elsewhere. The files are in `assets/brand/` (the DocketStead website keeps a copy of the logo).
 //!
 //! Both the full app and the startup app (unlock and setup pages) serve them, so the logo
 //! shows on every page, the locked server's included.
